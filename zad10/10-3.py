@@ -114,7 +114,6 @@ class SlotMachine(tk.Tk):
         self.button.config(state="normal")
 
     def flash(self, n):
-        """Miganie bębnów po wygranej."""
         color = "#ffe066" if n % 2 == 1 else REEL_BG
         for lbl in self.reels:
             lbl.config(bg=color)
