@@ -5,8 +5,8 @@ from pathlib import Path
 ICON_DIR = Path(__file__).resolve().parent / "icons"
 SYMBOLS = ["cherry", "lemon", "bell", "star", "seven"]
 
-SPIN_TICKS = (12, 18, 24)  # po ilu krokach animacji zatrzymuje się każdy bęben
-TICK_MS = 70  # odstęp między klatkami animacji
+SPIN_TICKS = (12, 18, 24)
+TICK_MS = 70
 
 BG = "#262640"
 REEL_BG = "#f4f1e8"
