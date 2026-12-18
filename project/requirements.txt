@@ -1,0 +1,6 @@
+fastapi[standard]
+psycopg2-binary
+redis
+bcrypt
+pyjwt
+pydantic-settings
